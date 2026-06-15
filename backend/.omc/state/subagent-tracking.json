@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "agent_id": "ad45cb839d3697c19",
+      "agent_type": "general-purpose",
+      "started_at": "2026-06-15T18:05:39.989Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-15T18:07:11.522Z",
+      "duration_ms": 91533
+    }
+  ],
+  "total_spawned": 1,
+  "total_completed": 9,
+  "total_failed": 0,
+  "last_updated": "2026-06-15T18:07:11.625Z"
+}

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -c '```mermaid' LTI-LJQR-parte2-arquitectura.md)",
+      "Bash(grep -c '```' LTI-LJQR-parte2-arquitectura.md)",
+      "Bash(which openspec *)",
+      "Bash(npx openspec *)",
+      "Bash(ls openspec/)",
+      "Bash(openspec new *)",
+      "Bash(openspec status *)",
+      "Bash(openspec instructions *)",
+      "Bash(pnpm add *)"
+    ]
+  }
+}

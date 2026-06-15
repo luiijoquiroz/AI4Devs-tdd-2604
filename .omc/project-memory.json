@@ -1,0 +1,251 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1781483808791,
+  "projectRoot": "/home/notfound/workspace/AI4Devs/AI4Devs-tdd-2604",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "cd /home/notfound/workspace/AI4Devs/AI4Devs-tdd-2604/backend && pnpm add -D vitest @vitest/coverage-v8 2>&1",
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "backend": {
+      "path": "backend",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1781483808782,
+      "keyFiles": [
+        "api-spec.yaml",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "tsconfig.json"
+      ]
+    },
+    "frontend": {
+      "path": "frontend",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1781483808783,
+      "keyFiles": [
+        "README.md",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "tsconfig.json"
+      ]
+    },
+    "backend/node_modules": {
+      "path": "backend/node_modules",
+      "purpose": "Dependencies",
+      "fileCount": 1,
+      "lastAccessed": 1781483808787,
+      "keyFiles": []
+    },
+    "backend/src": {
+      "path": "backend/src",
+      "purpose": "Source code",
+      "fileCount": 1,
+      "lastAccessed": 1781483808788,
+      "keyFiles": [
+        "index.ts"
+      ]
+    },
+    "frontend/node_modules": {
+      "path": "frontend/node_modules",
+      "purpose": "Dependencies",
+      "fileCount": 1,
+      "lastAccessed": 1781483808789,
+      "keyFiles": []
+    },
+    "frontend/public": {
+      "path": "frontend/public",
+      "purpose": "Public files",
+      "fileCount": 5,
+      "lastAccessed": 1781483808789,
+      "keyFiles": [
+        "favicon.ico",
+        "index.html",
+        "logo192.png"
+      ]
+    },
+    "frontend/src": {
+      "path": "frontend/src",
+      "purpose": "Source code",
+      "fileCount": 8,
+      "lastAccessed": 1781483808789,
+      "keyFiles": [
+        "App.css",
+        "App.js",
+        "App.tsx"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "backend/package.json",
+      "accessCount": 7,
+      "lastAccessed": 1781537366805,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/test/ tests-iniciales.test.ts",
+      "accessCount": 7,
+      "lastAccessed": 1781537644479,
+      "type": "file"
+    },
+    {
+      "path": "promts/backlog-tests-insercion-candidato.md",
+      "accessCount": 4,
+      "lastAccessed": 1781490636037,
+      "type": "file"
+    },
+    {
+      "path": "backend/prisma/schema.prisma",
+      "accessCount": 4,
+      "lastAccessed": 1781490647065,
+      "type": "file"
+    },
+    {
+      "path": "frontend/package.json",
+      "accessCount": 3,
+      "lastAccessed": 1781488928839,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/domain/models/Candidate.ts",
+      "accessCount": 3,
+      "lastAccessed": 1781490640135,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/application/services/candidateService.ts",
+      "accessCount": 3,
+      "lastAccessed": 1781490640517,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/application/validator.ts",
+      "accessCount": 3,
+      "lastAccessed": 1781490640908,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 1,
+      "lastAccessed": 1781483885561,
+      "type": "file"
+    },
+    {
+      "path": "CLAUDE.md",
+      "accessCount": 1,
+      "lastAccessed": 1781487003004,
+      "type": "file"
+    },
+    {
+      "path": "LTI-LJQR.md",
+      "accessCount": 1,
+      "lastAccessed": 1781487851924,
+      "type": "file"
+    },
+    {
+      "path": "promts/promts.md",
+      "accessCount": 1,
+      "lastAccessed": 1781487875407,
+      "type": "file"
+    },
+    {
+      "path": "LTI-LJQR-parte2-arquitectura.md",
+      "accessCount": 1,
+      "lastAccessed": 1781488320740,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/index.ts",
+      "accessCount": 1,
+      "lastAccessed": 1781488934297,
+      "type": "file"
+    },
+    {
+      "path": "PROJECT_OVERVIEW.md",
+      "accessCount": 1,
+      "lastAccessed": 1781488976364,
+      "type": "file"
+    },
+    {
+      "path": "backend/openspec/config.yaml",
+      "accessCount": 1,
+      "lastAccessed": 1781490646304,
+      "type": "file"
+    },
+    {
+      "path": "promts/prompts-iniciales.md",
+      "accessCount": 1,
+      "lastAccessed": 1781490647342,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/domain/models/Education.ts",
+      "accessCount": 1,
+      "lastAccessed": 1781536838051,
+      "type": "file"
+    },
+    {
+      "path": "backend/tsconfig.json",
+      "accessCount": 1,
+      "lastAccessed": 1781536838102,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/domain/models/WorkExperience.ts",
+      "accessCount": 1,
+      "lastAccessed": 1781536898612,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/domain/models/Resume.ts",
+      "accessCount": 1,
+      "lastAccessed": 1781536898670,
+      "type": "file"
+    },
+    {
+      "path": "backend/vitest.config.ts",
+      "accessCount": 1,
+      "lastAccessed": 1781537352918,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

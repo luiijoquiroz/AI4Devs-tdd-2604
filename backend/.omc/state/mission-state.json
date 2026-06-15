@@ -1,0 +1,117 @@
+{
+  "updatedAt": "2026-06-15T18:07:11.522Z",
+  "missions": [
+    {
+      "id": "session:6ec3a3c6-df9c-47e8-8700-97e586fea90a:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-06-15T18:05:39.989Z",
+      "updatedAt": "2026-06-15T18:07:11.522Z",
+      "status": "done",
+      "workerCount": 1,
+      "taskCounts": {
+        "total": 1,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 0,
+        "completed": 1,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "general-purpose:ad45cb8",
+          "role": "general-purpose",
+          "ownership": "ad45cb839d3697c19",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-15T18:07:11.522Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:ad45cb839d3697c19:2026-06-15T18:05:39.989Z",
+          "at": "2026-06-15T18:05:39.989Z",
+          "kind": "update",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "started general-purpose:ad45cb8",
+          "sourceKey": "session-start:ad45cb839d3697c19"
+        },
+        {
+          "id": "session-stop:ad45cb839d3697c19:2026-06-15T18:06:38.755Z",
+          "at": "2026-06-15T18:06:38.755Z",
+          "kind": "completion",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "completed",
+          "sourceKey": "session-stop:ad45cb839d3697c19"
+        },
+        {
+          "id": "session-stop:ad45cb839d3697c19:2026-06-15T18:06:43.245Z",
+          "at": "2026-06-15T18:06:43.245Z",
+          "kind": "completion",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "completed",
+          "sourceKey": "session-stop:ad45cb839d3697c19"
+        },
+        {
+          "id": "session-stop:ad45cb839d3697c19:2026-06-15T18:06:49.261Z",
+          "at": "2026-06-15T18:06:49.261Z",
+          "kind": "completion",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "completed",
+          "sourceKey": "session-stop:ad45cb839d3697c19"
+        },
+        {
+          "id": "session-stop:ad45cb839d3697c19:2026-06-15T18:06:53.797Z",
+          "at": "2026-06-15T18:06:53.797Z",
+          "kind": "completion",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "completed",
+          "sourceKey": "session-stop:ad45cb839d3697c19"
+        },
+        {
+          "id": "session-stop:ad45cb839d3697c19:2026-06-15T18:06:58.949Z",
+          "at": "2026-06-15T18:06:58.949Z",
+          "kind": "completion",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "completed",
+          "sourceKey": "session-stop:ad45cb839d3697c19"
+        },
+        {
+          "id": "session-stop:ad45cb839d3697c19:2026-06-15T18:07:02.481Z",
+          "at": "2026-06-15T18:07:02.481Z",
+          "kind": "completion",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "completed",
+          "sourceKey": "session-stop:ad45cb839d3697c19"
+        },
+        {
+          "id": "session-stop:ad45cb839d3697c19:2026-06-15T18:07:06.604Z",
+          "at": "2026-06-15T18:07:06.604Z",
+          "kind": "completion",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "completed",
+          "sourceKey": "session-stop:ad45cb839d3697c19"
+        },
+        {
+          "id": "session-stop:ad45cb839d3697c19:2026-06-15T18:07:10.884Z",
+          "at": "2026-06-15T18:07:10.884Z",
+          "kind": "completion",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "completed",
+          "sourceKey": "session-stop:ad45cb839d3697c19"
+        },
+        {
+          "id": "session-stop:ad45cb839d3697c19:2026-06-15T18:07:11.522Z",
+          "at": "2026-06-15T18:07:11.522Z",
+          "kind": "completion",
+          "agent": "general-purpose:ad45cb8",
+          "detail": "completed",
+          "sourceKey": "session-stop:ad45cb839d3697c19"
+        }
+      ]
+    }
+  ]
+}

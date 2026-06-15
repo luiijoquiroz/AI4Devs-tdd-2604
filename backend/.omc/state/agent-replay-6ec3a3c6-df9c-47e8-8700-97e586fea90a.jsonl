@@ -1,0 +1,13 @@
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"tdd-refactorer"}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"openspec-archive-change"}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"openspec-sync-specs"}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":58766}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":63256}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":69272}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":73808}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":78960}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":82492}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":86615}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":90895}
+{"t":0,"agent":"ad45cb8","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":91533}
